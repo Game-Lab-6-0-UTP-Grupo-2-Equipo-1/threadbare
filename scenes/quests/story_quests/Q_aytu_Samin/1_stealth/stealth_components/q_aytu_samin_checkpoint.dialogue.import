@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dq8dygvc7dig5"
+path="res://.godot/imported/q_aytu_samin_checkpoint.dialogue-16f97b9594e6e771fd6142389b0ea0bd.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/1_stealth/stealth_components/q_aytu_samin_checkpoint.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_checkpoint.dialogue-16f97b9594e6e771fd6142389b0ea0bd.tres"]
+
+[params]
+
+defaults=true

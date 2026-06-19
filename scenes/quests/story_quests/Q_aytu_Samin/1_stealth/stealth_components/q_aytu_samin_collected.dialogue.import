@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://jvsfah61ybp8"
+path="res://.godot/imported/q_aytu_samin_collected.dialogue-f227a1d1edcdc10d75c3e77c7225390e.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/1_stealth/stealth_components/q_aytu_samin_collected.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_collected.dialogue-f227a1d1edcdc10d75c3e77c7225390e.tres"]
+
+[params]
+
+defaults=true

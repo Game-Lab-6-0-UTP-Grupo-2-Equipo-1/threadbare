@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dxg83lwsk10h8"
+path="res://.godot/imported/q_aytu_samin_outro.dialogue-bc4ca60e658c156f65989fdc394995fc.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/4_outro/outro_components/q_aytu_samin_outro.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_outro.dialogue-bc4ca60e658c156f65989fdc394995fc.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://h531wyoapwkc"
+path="res://.godot/imported/q_aytu_samin_intro.dialogue-4b83c51ae1443378cfbe9e04d924000e.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/0_intro/intro_components/q_aytu_samin_intro.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_intro.dialogue-4b83c51ae1443378cfbe9e04d924000e.tres"]
+
+[params]
+
+defaults=true

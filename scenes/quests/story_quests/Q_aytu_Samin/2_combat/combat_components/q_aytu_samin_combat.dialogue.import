@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ccdwyg34qqwyk"
+path="res://.godot/imported/q_aytu_samin_combat.dialogue-04101f6cb886ab1edc94b492294f444c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/2_combat/combat_components/q_aytu_samin_combat.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_combat.dialogue-04101f6cb886ab1edc94b492294f444c.tres"]
+
+[params]
+
+defaults=true
