@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://de1fergdeqpee"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_sg0jp"]
+
+[resource]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("1_sg0jp")
+title = "Q'aytu Samin"
+first_scene = "uid://cmy5tic1ep2n4"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

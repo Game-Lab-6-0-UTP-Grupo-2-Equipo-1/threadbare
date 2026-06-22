@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://beavl2knucoqr"
+path="res://.godot/imported/q_aytu_samin_sequence_puzzle.dialogue-047d8c3f8455768c0bd9dcddac926196.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/Q_aytu_Samin/3_sequence_puzzle/q_aytu_samin_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/q_aytu_samin_sequence_puzzle.dialogue-047d8c3f8455768c0bd9dcddac926196.tres"]
+
+[params]
+
+defaults=true
