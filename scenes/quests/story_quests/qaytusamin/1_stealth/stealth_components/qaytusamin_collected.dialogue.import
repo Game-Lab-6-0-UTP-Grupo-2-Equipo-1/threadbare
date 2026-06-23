@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bpejj57u6v2vr"
+path="res://.godot/imported/qaytusamin_collected.dialogue-d549d6cee16b2fd2b23f91a8fbce14df.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/1_stealth/stealth_components/qaytusamin_collected.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_collected.dialogue-d549d6cee16b2fd2b23f91a8fbce14df.tres"]
+
+[params]
+
+defaults=true
