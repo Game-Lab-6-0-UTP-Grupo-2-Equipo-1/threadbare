@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://br33fflofmpu1"
+path="res://.godot/imported/qaytusamin_outro.dialogue-71c4733266e638455839081b927e630e.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/4_outro/outro_components/qaytusamin_outro.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_outro.dialogue-71c4733266e638455839081b927e630e.tres"]
+
+[params]
+
+defaults=true

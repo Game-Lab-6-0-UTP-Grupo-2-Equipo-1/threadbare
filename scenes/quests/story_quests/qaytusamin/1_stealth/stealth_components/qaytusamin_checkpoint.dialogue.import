@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://sb484qq2a0dq"
+path="res://.godot/imported/qaytusamin_checkpoint.dialogue-3dd7c90c6ec9edb485c2bd70a443855b.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/1_stealth/stealth_components/qaytusamin_checkpoint.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_checkpoint.dialogue-3dd7c90c6ec9edb485c2bd70a443855b.tres"]
+
+[params]
+
+defaults=true

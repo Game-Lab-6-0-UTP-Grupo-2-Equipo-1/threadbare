@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://u5brxhaxaytt"
+path="res://.godot/imported/qaytusamin_combat.dialogue-29766c807e57227f59612ada507d912f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/2_combat/combat_components/qaytusamin_combat.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_combat.dialogue-29766c807e57227f59612ada507d912f.tres"]
+
+[params]
+
+defaults=true

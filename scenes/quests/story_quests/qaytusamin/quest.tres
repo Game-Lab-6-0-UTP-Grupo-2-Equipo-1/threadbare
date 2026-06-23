@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://dgi8evpr5yjlj"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_1u25v"]
+
+[resource]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("1_1u25v")
+title = "qaytusamin"
+first_scene = "uid://b4xcpfehfg1bq"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"
