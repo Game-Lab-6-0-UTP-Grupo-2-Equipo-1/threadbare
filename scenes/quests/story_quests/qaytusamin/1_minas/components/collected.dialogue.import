@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b0wi2guu34pbt"
+path="res://.godot/imported/collected.dialogue-5b3e38e3db162c0847556272ee55fd9c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/1_minas/components/collected.dialogue"
+dest_files=["res://.godot/imported/collected.dialogue-5b3e38e3db162c0847556272ee55fd9c.tres"]
+
+[params]
+
+defaults=true

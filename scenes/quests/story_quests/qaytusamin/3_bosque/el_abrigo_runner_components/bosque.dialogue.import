@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ctb11aqx7hm22"
+path="res://.godot/imported/bosque.dialogue-04587241e5c2bfecf483aabed3f609d3.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/3_bosque/el_abrigo_runner_components/bosque.dialogue"
+dest_files=["res://.godot/imported/bosque.dialogue-04587241e5c2bfecf483aabed3f609d3.tres"]
+
+[params]
+
+defaults=true

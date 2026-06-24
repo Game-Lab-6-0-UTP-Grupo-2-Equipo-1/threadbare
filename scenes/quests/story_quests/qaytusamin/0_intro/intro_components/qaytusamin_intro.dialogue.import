@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c2smf3rvjluke"
+path="res://.godot/imported/qaytusamin_intro.dialogue-85b077254f07796f0ce0c85e83c0bb42.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/0_intro/intro_components/qaytusamin_intro.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_intro.dialogue-85b077254f07796f0ce0c85e83c0bb42.tres"]
+
+[params]
+
+defaults=true
