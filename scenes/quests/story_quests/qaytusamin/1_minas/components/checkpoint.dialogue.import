@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://li23ydqnnx5y"
+path="res://.godot/imported/checkpoint.dialogue-84fc11df2115f45bc16b04c365aef0f3.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/1_minas/components/checkpoint.dialogue"
+dest_files=["res://.godot/imported/checkpoint.dialogue-84fc11df2115f45bc16b04c365aef0f3.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: The Threadbare Authors
+# SPDX-License-Identifier: MPL-2.0
+~ start
+Killa: Ch'aska, activa tu memoria. 
+Killa: Estos queros tienen forma de flor y debes recordar su orden.
+Killa: ¡Pero ten mucho cuidado con Quya, la abeja territorial del templo! 
+Killa: Usa la lana que dejó Puca para guiarte y saber a cuál acercarte.
+
+Ch'aska: Entendido, Killa. 
+Ch'aska: Memorizaré el patrón de los queros, seguiré la lana de Puqa y esquivaré a esa abeja.
+
+
+=> END
+~ well_done
+Ch'aska: ¡Lo logré! Esquivé a Quya y completé la secuencia de los queros usando la lana de Puca.
+
+Killa: ¡Excelente trabajo, Ch'aska! Tu mente es ágil. 
+Killa: Ahora corre al bosque, el rastro de lana termina allí.
+=> END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bhm2vkamop5t0"
+path="res://.godot/imported/atrapar.dialogue-2ac077c7dcc408e0a478a4a6477b5306.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/3_bosque/el_abrigo_runner_components/atrapar.dialogue"
+dest_files=["res://.godot/imported/atrapar.dialogue-2ac077c7dcc408e0a478a4a6477b5306.tres"]
+
+[params]
+
+defaults=true

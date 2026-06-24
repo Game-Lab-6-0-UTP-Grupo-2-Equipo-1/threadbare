@@ -4,10 +4,12 @@
 ~ start
 do animation_player.play(&"walk_on")
 do animation_player.animation_finished
-Entre la bruma matinal y el susurro inquietante de las hojas, el viajero dio su primer paso hacia las entrañas del bosque...
-donde la luz del sol apenas lograba colarse entre los árboles centenarios.
-Sabía que cada paso lo alejaba de la seguridad del pueblo y lo acercaba a los misterios que dormían bajo las raíces y sombras de aquel lugar antiguo, pero no titubeó...
-El nieto del anciano Elder debía ser hallado...
+Killa: ¡Ch'aska, despierta! El Muqui se robó los dos ovillos sagrados el verde y el rojo y nuestro pueblo se está deshilachando por completo. 
+Killa: Tu misión es recuperarlos para salvar nuestro hogar. 
+Killa: Por suerte, la ovejita Puqa los siguió y fue dejando un rastro de su lana para guiarte en los desafíos. ¡Ve por ellos!
+
+Ch'aska: ¡No dejaré que nuestro mundo se descosa, Killa! 
+Ch'aska: Seguiré el rastro de lana de Puca y traeré de vuelta esos ovillos. 
+Ch'aska: ¡La misión empieza ya!
 do animation_player.play(&"walk_off")
-Así, con el corazón encendido por la bondad y la determinación, se adentró en la espesura, donde la aventura lo esperaba.
 => END

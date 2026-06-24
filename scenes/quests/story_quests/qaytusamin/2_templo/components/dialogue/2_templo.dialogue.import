@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b1n4kmjqeapji"
+path="res://.godot/imported/2_templo.dialogue-198e87a747e2d9a3115548b12292574b.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/2_templo/components/dialogue/2_templo.dialogue"
+dest_files=["res://.godot/imported/2_templo.dialogue-198e87a747e2d9a3115548b12292574b.tres"]
+
+[params]
+
+defaults=true

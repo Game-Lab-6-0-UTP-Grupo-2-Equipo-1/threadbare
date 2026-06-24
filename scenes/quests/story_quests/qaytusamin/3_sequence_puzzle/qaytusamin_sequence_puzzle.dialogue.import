@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bfp032hkph55l"
+path="res://.godot/imported/qaytusamin_sequence_puzzle.dialogue-d3ffd6df6991d21f5da7f1350c5ccf06.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/qaytusamin/3_sequence_puzzle/qaytusamin_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/qaytusamin_sequence_puzzle.dialogue-d3ffd6df6991d21f5da7f1350c5ccf06.tres"]
+
+[params]
+
+defaults=true

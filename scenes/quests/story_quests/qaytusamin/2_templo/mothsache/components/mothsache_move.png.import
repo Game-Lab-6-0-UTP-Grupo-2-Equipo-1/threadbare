@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btuiljwbqtdrg"
-path="res://.godot/imported/mothsache_attack.png-492e5aa235beff2f2ebf75c5e5b15e67.ctex"
+uid="uid://bthbgahd3dlgd"
+path="res://.godot/imported/mothsache_move.png-249d7cceb048c288eb8302b0e591bb57.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/game_elements/characters/enemies/mothsache/components/mothsache_attack.png"
-dest_files=["res://.godot/imported/mothsache_attack.png-492e5aa235beff2f2ebf75c5e5b15e67.ctex"]
+source_file="res://scenes/quests/story_quests/qaytusamin/2_templo/mothsache/components/mothsache_move.png"
+dest_files=["res://.godot/imported/mothsache_move.png-249d7cceb048c288eb8302b0e591bb57.ctex"]
 
 [params]
 

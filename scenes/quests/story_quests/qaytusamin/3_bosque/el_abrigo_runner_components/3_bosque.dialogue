@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: The Threadbare Authors
+# SPDX-License-Identifier: MPL-2.0
+~ start
+Killa: ¡Has llegado al laberinto de piedra de Qenqo, Ch'aska! El rastro de lana termina aquí. 
+Killa: Tu ovejita Puca tiene el último ovillo, el ovillo rojo, pero está asustadísima y no para de correr. 
+Killa: ¡Debes ser muy rápida, perseguirla y atraparla!
+
+Ch'aska: ¡Por fin te encontré, Puqa! 
+Ch'aska: Gracias por los rastros de lana que dejaste atrás, ¡ahora espera, que debo alcanzarte!
+
+=> END
+~ well_done
+
+Ch'aska: ¡Por fin tenemos los dos ovillos de vuelta!
+
+Killa: ¡Increíble, Ch'aska! Lo lograste. 
+Killa: Es hora de regresar y salvar a nuestro pueblo antes de que se termine de descoser.
+=> END

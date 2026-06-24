@@ -1,10 +1,16 @@
 # SPDX-FileCopyrightText: The Threadbare Authors
 # SPDX-License-Identifier: MPL-2.0
 ~ start
-Apolo: Python no debe de estar muy lejos... Es hora de atraparlo con las manos en la masa.
+Killa: Ch'aska, entra a las profundidades del socavón. 
+Killa: Debes cruzar este laberinto oscuro en completo sigilo. 
+Killa: Esquiva las linternas de los Muquis, porque si te ven, te matarán. 
+Killa: ¡Sigue las pistas de lana que dejó Puca para encontrar el ovillo verde!
+
+Ch'aska: Todo está muy oscuro, pero me moveré como el viento entre las sombras. 
+Ch'aska: ¡Esos duendes no sabrán qué los cruzó!
 => END
+
 ~ well_done
-Apolo: ¡Ahí estás, bola de lana maldita! ¡Ríndete o prepararé la cazuela!
-Oveja: *Mastica el juguete de Apolo con indiferencia*
-Apolo: ¡No ignores a tu destino, Phyton! ¡La justicia tiene forma de niño y se llama Apolo!
+Ch'aska: ¡Lo tengo! El ovillo verde está a salvo y las pistas de lana de Puqa me ayudaron muchísimo.
+Killa: ¡Buen trabajo, Ch'aska! Pero no hay tiempo que perder, el rastro de lana continúa hacia el templo..
 => END
